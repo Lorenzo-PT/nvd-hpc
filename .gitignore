@@ -1,0 +1,4 @@
+nvd_files/
+*.so
+__pycache__/
+*.pyc
